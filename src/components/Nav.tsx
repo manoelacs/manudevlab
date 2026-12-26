@@ -5,7 +5,10 @@ export function Nav() {
     <header className="nav-wrap">
       <nav aria-label="Main" className="container nav">
         <Link href="/" className="logo">
-          Manudev Lab
+          <span className="logo-mark" aria-hidden="true">
+            &lt;/&gt;
+          </span>
+          <span className="logo-word">manudev lab</span>
         </Link>
         <div className="nav-links">
           <Link href="/services">Services</Link>
