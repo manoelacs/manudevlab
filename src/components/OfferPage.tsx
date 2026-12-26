@@ -17,6 +17,7 @@ type Props = {
   film?: string;
   screens?: { src: string; alt: string; caption: string }[];
   screenShape?: "phone" | "desktop";
+  liveExamples?: { name: string; description: string; href: string }[];
   listTitle: string;
   list: string[];
   examples?: string[];
@@ -70,6 +71,24 @@ export function OfferPage(p: Props) {
                   />
                 </div>
                 <p>{s.caption}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {p.liveExamples ? (
+        <section className="container screens-section">
+          <h2 className="h2">Open a live example</h2>
+          <p className="media-note">Working demos with sample menus. Each opens in a new tab.</p>
+          <ul className="live-examples">
+            {p.liveExamples.map((e) => (
+              <li key={e.href}>
+                <h3 className="h3">{e.name}</h3>
+                <p>{e.description}</p>
+                <a href={e.href} target="_blank" rel="noreferrer" className="btn btn-outline" aria-label={`Open ${e.name} in a new tab`}>
+                  Open the menu
+                </a>
               </li>
             ))}
           </ul>

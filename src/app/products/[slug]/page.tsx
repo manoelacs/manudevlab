@@ -32,6 +32,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
       film={p.film}
       screens={p.screens}
       screenShape={p.screenShape}
+      liveExamples={p.liveExamples}
       mediaCaption={p.film ? `Product screens shown with sample content. Current stage: ${p.status.toLowerCase()}.` : "How the package is planned to work."}
       listTitle={p.status === "Planned" ? "What is planned" : "Features"}
       list={p.features}

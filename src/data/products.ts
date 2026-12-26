@@ -24,6 +24,8 @@ export type Product = {
   /** Real product screens, shown with sample content. */
   screens?: { src: string; alt: string; caption: string }[];
   screenShape?: "phone" | "desktop";
+  /** Working examples hosted elsewhere that anyone can open. */
+  liveExamples?: { name: string; description: string; href: string }[];
 };
 
 /** Manudev Lab's own products. Keep each status honest: it is shown next to the name everywhere. */
@@ -82,6 +84,18 @@ export const products: Product[] = [
       { src: "/media/screens/menu-sq0.jpg", alt: "Menu categories with dish pictures in Albanian", caption: "Dishes people can see, not just read" },
       { src: "/media/screens/menu-list.jpg", alt: "A guest's list with two dishes and a total", caption: "A list to show the waiter" },
       { src: "/media/screens/menu-ask.jpg", alt: "The menu suggests vegetarian dishes in a chat", caption: "Guests ask, the menu suggests" },
+    ],
+    liveExamples: [
+      {
+        name: "QR Menu Studio",
+        description: "One café menu in three styles: Minimal, Bold and Cozy. Switch the style and see the whole menu change.",
+        href: "https://qr-menu-studio-manu.sublimejive4.chatgpt.site/",
+      },
+      {
+        name: "Hotspot Durrës menu",
+        description: "A bar menu with drinks, coffee, small plates and desserts, in English, Albanian, Italian and German.",
+        href: "https://hotspot-durres-menu.sublimejive4.chatgpt.site/",
+      },
     ],
   },
   {
