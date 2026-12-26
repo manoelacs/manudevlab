@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ProductGrid, ServiceList } from "@/components/Cards";
-import { Demo } from "@/components/demos";
+import { Film } from "@/components/Film";
 import { process } from "@/data/services";
 
 export default function Home() {
@@ -11,7 +11,7 @@ export default function Home() {
           <div className="hero-text">
             <h1 className="h1">AI assistants, websites and apps for your business.</h1>
             <p className="lead">
-              See every service and product, try the examples, and request a quote for the one you need.
+              Give your customers something they enjoy using. Watch the products, try the examples, and request a quote for the one you need.
             </p>
             <div className="btn-row">
               <Link href="/hire#request" className="btn">
@@ -22,7 +22,10 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <Demo name="chat" />
+          <div>
+            <Film src="/media/reel.mp4" poster="/media/reel.jpg" label="Manudev Lab products in use: guest chat, digital menu, property search, beach conditions and birthday surprise" />
+            <p className="media-note">Our products, shown with sample content.</p>
+          </div>
         </div>
       </section>
 

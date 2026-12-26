@@ -11,6 +11,12 @@ export type Service = {
   examples: string[];
   demo: DemoKey;
   demoCaption: string;
+  /** One line that says why a client would want it. */
+  pitch: string;
+  image: string;
+  imageAlt: string;
+  /** What the picture shows. */
+  imageCaption: string;
 };
 
 /** Everything a client can hire Manudev Lab for. The services pages, home page and request form all read this list. */
@@ -31,6 +37,10 @@ export const services: Service[] = [
     examples: ["Opening hours and booking questions", "Guest support for rentals", "Product questions in an online shop"],
     demo: "chat",
     demoCaption: "Ask the assistant of a sample café. Choose a question to see how it replies.",
+    pitch: "Never leave a customer waiting for an answer.",
+    image: "/media/svc-ai-assistants.jpg",
+    imageAlt: "Two phones with assistant chats, one for rental guests and one for a restaurant menu",
+    imageCaption: "Two assistants by Manudev Lab: guest support and a menu guide.",
   },
   {
     slug: "websites",
@@ -48,6 +58,10 @@ export const services: Service[] = [
     examples: ["Restaurant site with menu", "Landing page for a new service", "Refresh of an outdated website"],
     demo: "website",
     demoCaption: "A sample restaurant website. Switch the language to see the whole page change.",
+    pitch: "Be the business people choose after one look at their phone.",
+    image: "/media/svc-websites.jpg",
+    imageAlt: "A beach conditions website on a computer and a phone",
+    imageCaption: "Albania Beaches, a website by Manudev Lab.",
   },
   {
     slug: "web-apps",
@@ -65,6 +79,10 @@ export const services: Service[] = [
     examples: ["Booking system for apartments", "Client portal", "Internal operations dashboard"],
     demo: "dashboard",
     demoCaption: "A sample bookings dashboard. Filter the list, or confirm a pending request.",
+    pitch: "Replace the spreadsheet with a tool your team likes using.",
+    image: "/media/svc-web-apps.jpg",
+    imageAlt: "A property search web app with three listings",
+    imageCaption: "Albania Homes, a web app by Manudev Lab.",
   },
   {
     slug: "mobile-apps",
@@ -81,6 +99,10 @@ export const services: Service[] = [
     examples: ["Class or appointment booking", "Community app", "Companion app for an existing service"],
     demo: "mobile",
     demoCaption: "A sample class-booking app. Pick a class and reserve a place.",
+    pitch: "Put your service in your customer's pocket.",
+    image: "/media/svc-mobile-apps.jpg",
+    imageAlt: "A phone showing a class booking app",
+    imageCaption: "A sample class-booking app. Try it below.",
   },
   {
     slug: "frontend-support",
@@ -98,6 +120,10 @@ export const services: Service[] = [
     examples: ["A shared component library", "A slow page made fast", "A feature delivered end to end"],
     demo: "components",
     demoCaption: "A sample component with every state handled. Change the options to test it.",
+    pitch: "Ship the features your team has been waiting for.",
+    image: "/media/svc-frontend-support.jpg",
+    imageAlt: "A button component with its style and state options",
+    imageCaption: "A sample component from a design system. Try it below.",
   },
   {
     slug: "localization",
@@ -115,6 +141,10 @@ export const services: Service[] = [
     examples: ["Tourist menu in four languages", "Product launch in Albania", "Portuguese version of an app"],
     demo: "menu",
     demoCaption: "A sample menu item. Change the language to see the text and labels adapt.",
+    pitch: "Speak to every customer as if you were local.",
+    image: "/media/svc-localization.jpg",
+    imageAlt: "The same menu on two phones, in Albanian and in English",
+    imageCaption: "One menu by Manudev Lab, in Albanian and English.",
   },
 ];
 

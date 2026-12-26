@@ -14,6 +14,16 @@ export type Product = {
   cta: string;
   demo: DemoKey;
   demoCaption: string;
+  /** One line that says why a customer would want it. */
+  pitch: string;
+  /** Card and poster image in /public/media. */
+  image: string;
+  imageAlt: string;
+  /** Short silent film in /public/media, if the product has screens to show. */
+  film?: string;
+  /** Real product screens, shown with sample content. */
+  screens?: { src: string; alt: string; caption: string }[];
+  screenShape?: "phone" | "desktop";
 };
 
 /** Manudev Lab's own products. Keep each status honest: it is shown next to the name everywhere. */
@@ -35,6 +45,16 @@ export const products: Product[] = [
     cta: "Ask to join the pilot",
     demo: "host",
     demoCaption: "Sample guest conversation. Try the refund question to see the hand-off to the host.",
+    pitch: "Your guests get answers at 2 a.m. You get to sleep.",
+    image: "/media/host.jpg",
+    imageAlt: "A phone showing a guest chat at night by the sea",
+    film: "/media/host.mp4",
+    screenShape: "phone",
+    screens: [
+      { src: "/media/screens/host3.jpg", alt: "The assistant explains late check-in and sends the entrance pin", caption: "Late arrivals get clear directions" },
+      { src: "/media/screens/host6.jpg", alt: "The assistant answers a question in German", caption: "Guests write in their own language" },
+      { src: "/media/screens/host9.jpg", alt: "The assistant tells a guest the host has been alerted about a leak", caption: "Problems reach you straight away" },
+    ],
   },
   {
     slug: "digital-menus",
@@ -53,6 +73,16 @@ export const products: Product[] = [
     cta: "Ask for early access",
     demo: "menu",
     demoCaption: "Sample menu item. Change the language as a guest would.",
+    pitch: "Turn a paper menu into one that guests enjoy opening.",
+    image: "/media/menu.jpg",
+    imageAlt: "A phone showing a colourful restaurant menu at sunset",
+    film: "/media/menu.mp4",
+    screenShape: "phone",
+    screens: [
+      { src: "/media/screens/menu-sq0.jpg", alt: "Menu categories with dish pictures in Albanian", caption: "Dishes people can see, not just read" },
+      { src: "/media/screens/menu-list.jpg", alt: "A guest's list with two dishes and a total", caption: "A list to show the waiter" },
+      { src: "/media/screens/menu-ask.jpg", alt: "The menu suggests vegetarian dishes in a chat", caption: "Guests ask, the menu suggests" },
+    ],
   },
   {
     slug: "albania-homes",
@@ -71,6 +101,16 @@ export const products: Product[] = [
     cta: "Ask about Albania Homes",
     demo: "homes",
     demoCaption: "Sample listings. Choose a request to see the matches.",
+    pitch: "Help buyers find the right home, and reach you in one tap.",
+    image: "/media/homes.jpg",
+    imageAlt: "A property search website above a coastal town",
+    film: "/media/homes.mp4",
+    screenShape: "desktop",
+    screens: [
+      { src: "/media/screens/homes-desk.jpg", alt: "Three sample homes with prices and contact buttons", caption: "Clear listings with direct contact" },
+      { src: "/media/screens/homes-search.jpg", alt: "Search results for homes with the word sea", caption: "Results that narrow as you type" },
+      { src: "/media/screens/homes-sq.jpg", alt: "The same listings in Albanian", caption: "Albanian and English" },
+    ],
   },
   {
     slug: "albania-beaches",
@@ -89,6 +129,16 @@ export const products: Product[] = [
     cta: "Ask about Albania Beaches",
     demo: "beaches",
     demoCaption: "Sample readings, not live data. Select a beach to compare.",
+    pitch: "Know which beach is calm today, before you drive there.",
+    image: "/media/beaches.jpg",
+    imageAlt: "A phone showing beach conditions in front of a sandy bay",
+    film: "/media/beaches.mp4",
+    screenShape: "phone",
+    screens: [
+      { src: "/media/screens/beach-a.jpg", alt: "List of beaches by region with conditions", caption: "Every beach, grouped by region" },
+      { src: "/media/screens/beach-b.jpg", alt: "Beach cards with a swimming status each", caption: "A status you understand at a glance" },
+      { src: "/media/screens/beach-c.jpg", alt: "Temperature, waves and wind for Dhërmi beach", caption: "Details for each beach" },
+    ],
   },
   {
     slug: "bdaybox",
@@ -102,6 +152,16 @@ export const products: Product[] = [
     cta: "Ask about bdaybox",
     demo: "countdown",
     demoCaption: "Sample surprise. Move through the days to see the hints and the reveal.",
+    pitch: "Give them a birthday they will talk about for years.",
+    image: "/media/bday.jpg",
+    imageAlt: "A phone showing a birthday countdown with confetti",
+    film: "/media/bday.mp4",
+    screenShape: "phone",
+    screens: [
+      { src: "/media/screens/bday-count.jpg", alt: "A countdown with two hints", caption: "A countdown with hints" },
+      { src: "/media/screens/bday-cake.jpg", alt: "A cake with a candle to blow out", caption: "A candle to blow out" },
+      { src: "/media/screens/fire12.jpg", alt: "Fireworks with a happy birthday message", caption: "A finale made for them" },
+    ],
   },
   {
     slug: "ai-assistant-core",
@@ -115,5 +175,8 @@ export const products: Product[] = [
     cta: "Ask about the package",
     demo: "core",
     demoCaption: "How the package is planned to fit into an app.",
+    pitch: "Add an assistant to your app without starting from zero.",
+    image: "/media/core.jpg",
+    imageAlt: "Diagram of the assistant package between an app and its information",
   },
 ];

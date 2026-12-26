@@ -1,16 +1,22 @@
+import Image from "next/image";
 import Link from "next/link";
 import { products } from "@/data/products";
 import { services } from "@/data/services";
 
+const sizes = "(max-width: 640px) 95vw, (max-width: 960px) 47vw, 370px";
+
 export function ServiceList() {
   return (
-    <ul className="service-list">
+    <ul className="card-grid">
       {services.map((s) => (
         <li key={s.slug}>
           <Link href={`/services/${s.slug}`}>
-            <h3>{s.title}</h3>
-            <p>{s.summary}</p>
-            <span className="go">See example</span>
+            <Image src={s.image} alt="" width={1280} height={720} sizes={sizes} />
+            <div className="card-body">
+              <h3>{s.title}</h3>
+              <p>{s.pitch}</p>
+              <span className="go">See example</span>
+            </div>
           </Link>
         </li>
       ))}
@@ -20,14 +26,17 @@ export function ServiceList() {
 
 export function ProductGrid() {
   return (
-    <ul className="product-grid">
+    <ul className="card-grid">
       {products.map((p) => (
         <li key={p.slug}>
           <Link href={`/products/${p.slug}`}>
-            <span className="status">{p.status}</span>
-            <h3>{p.name}</h3>
-            <p>{p.summary}</p>
-            <span className="product-for">For {p.audience.charAt(0).toLowerCase() + p.audience.slice(1)}</span>
+            <Image src={p.image} alt="" width={1280} height={720} sizes={sizes} />
+            <div className="card-body">
+              <span className="status">{p.status}</span>
+              <h3>{p.name}</h3>
+              <p>{p.pitch}</p>
+              <span className="go">{p.film ? "Watch it work" : "See the plan"}</span>
+            </div>
           </Link>
         </li>
       ))}

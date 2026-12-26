@@ -24,7 +24,11 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       back={{ href: "/services", label: "All services" }}
       title={s.title}
       audience={s.goodFor}
+      pitch={s.pitch}
       description={s.description}
+      image={s.image}
+      imageAlt={s.imageAlt}
+      mediaCaption={`${s.imageCaption} Shown with sample content.`}
       listTitle="What can be included"
       list={s.includes}
       examples={s.examples}
